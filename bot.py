@@ -1,8 +1,7 @@
-import time, requests, pandas as pd
+import os
 
-# ============ CONFIGURATION ============
-BOT_TOKEN = "8624878502:AAE3P6Mwl5Y1U_x_2762GBiOOPO0nxwVKPY"
-CHAT_ID   = "675699367"
+BOT_TOKEN = os.environ.get("BOT_TOKEN")
+CHAT_ID   = os.environ.get("CHAT_ID")
 CHECK_INTERVAL_MINUTES = 60          # scan every 5 minutes
 MIN_VOLUME_24H = 50_000_000         # 50 million USDT minimum
 # ======================================
